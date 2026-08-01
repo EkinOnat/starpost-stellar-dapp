@@ -6,7 +6,7 @@ This project was created for **Level 1 — White Belt** of the Rise In Stellar J
 
 ## Live application
 
-**[Open StarPost](LIVE_DEMO_URL)**
+**[Open StarPost](https://starpost-ekin.ekinonat10.chatgpt.site)**
 
 > StarPost uses Stellar Testnet only. No real XLM is used.
 
