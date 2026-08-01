@@ -43,15 +43,20 @@ This project was created for **Level 1 — White Belt** of the Rise In Stellar J
 
 ## Screenshots
 
-<!-- Submission screenshots will be added after the final real-wallet verification. -->
-
 ### Wallet connected and balance displayed
 
-`docs/screenshots/wallet-connected.png`
+![Freighter wallet connected on Stellar Testnet with the XLM balance displayed](docs/screenshots/wallet-connected.png)
 
 ### Successful Testnet transaction
 
-`docs/screenshots/transaction-success.png`
+![StarPost showing the confirmed 1 XLM Testnet payment and transaction result](docs/screenshots/transaction-success.png)
+
+## Verified Testnet transaction
+
+- **Status:** Successful
+- **Amount:** 1 XLM
+- **Memo:** `Thank you: A little light`
+- **Transaction hash:** [`c968c65f7b981f774223e221dac2652727bb8cd66d1ec33c6ae3aa8061e33d2f`](https://stellar.expert/explorer/testnet/tx/c968c65f7b981f774223e221dac2652727bb8cd66d1ec33c6ae3aa8061e33d2f)
 
 ## Technology
 
