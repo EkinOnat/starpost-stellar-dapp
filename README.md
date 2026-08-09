@@ -10,6 +10,13 @@ This project was created for **Level 1 — White Belt** of the Rise In Stellar J
 
 > StarPost uses Stellar Testnet only. No real XLM is used.
 
+## Reviewer quick links
+
+- **Public repository:** [github.com/EkinOnat/starpost-stellar-dapp](https://github.com/EkinOnat/starpost-stellar-dapp)
+- **Live demo:** [starpost-ekin.ekinonat10.chatgpt.site](https://starpost-ekin.ekinonat10.chatgpt.site)
+- **Successful Testnet transaction:** [`c968c65f…1e33d2f`](https://stellar.expert/explorer/testnet/tx/c968c65f7b981f774223e221dac2652727bb8cd66d1ec33c6ae3aa8061e33d2f)
+- **Implementation:** [`app/page.tsx`](app/page.tsx)
+
 ## Features
 
 - Connect and disconnect a Freighter wallet
@@ -40,6 +47,25 @@ This project was created for **Level 1 — White Belt** of the Rise In Stellar J
 | User feedback | Separate waiting-for-signature, submitting, confirmed, and error views |
 | Transaction proof | Shows the full hash, copy action, and Testnet explorer link |
 | Error handling | Covers missing Freighter, wrong network, invalid form data, missing accounts, rejected signatures, insufficient balance, and network errors |
+
+## Level 1 submission checklist
+
+- [x] React and TypeScript frontend
+- [x] Freighter wallet connection and disconnect
+- [x] Stellar Testnet network verification
+- [x] Connected wallet address and native XLM balance displayed
+- [x] Friendbot funding for eligible Testnet accounts
+- [x] Native XLM payment built with the Stellar SDK
+- [x] Transaction signed by Freighter without exposing a secret key
+- [x] Waiting, signing, submitting, success, and failure feedback visible
+- [x] Missing wallet, wrong network, rejected signature, invalid input, insufficient balance, and network errors handled
+- [x] Confirmed transaction hash displayed with a Stellar Explorer link
+- [x] Successful Testnet transaction included as verifiable proof
+- [x] Wallet-connected screenshot included
+- [x] Successful-transaction screenshot included
+- [x] Public GitHub repository with more than two meaningful commits
+- [x] README includes prerequisites, installation, usage, security notes, and project structure
+- [x] Live deployed application linked
 
 ## Screenshots
 
